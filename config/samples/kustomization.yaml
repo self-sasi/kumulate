@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- eval_v1alpha1_agenteval.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
